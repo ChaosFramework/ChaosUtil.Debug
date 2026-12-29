@@ -188,13 +188,13 @@ namespace ChaosUtil.Debug
             fieldData.Sort((line1, line2) => MemberInfo.Compare(fields[line1], fields[line2]));
             propertyData.Sort((line1, line2) => MemberInfo.Compare(properties[line1], properties[line2]));
 
-            string[] lineSeperator = new string[maxLength.Length];
+            string[] lineSeparator = new string[maxLength.Length];
             for (int i = 0; i < maxLength.Length; i++)
                 for (int j = 0; j < maxLength[i]; j++)
-                    lineSeperator[i] += "-";
+                    lineSeparator[i] += "-";
 
-            fieldData.Add(lineSeperator);
-            fieldData.Insert(0, lineSeperator);
+            fieldData.Add(lineSeparator);
+            fieldData.Insert(0, lineSeparator);
             fieldData.Insert(0, LOG_COLUMNS);
             fieldData.AddRange(propertyData);
             foreach (object[] line in fieldData)
